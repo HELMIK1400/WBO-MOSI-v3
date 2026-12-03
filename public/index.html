@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WBO-MOSI v3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="shell">
+
+  <header>
+    <div class="brand">
+      <div class="sigil">V3</div>
+      <div>
+        <h1 data-i18n="brand.title">WBO-MOSI | داشبورد اختصاصی کنترل</h1>
+        <p class="sub" id="subline">AUTONOMOUS NATIVE PATCH ENGINE :: v3.0.0</p>
+      </div>
+    </div>
+
+    <div class="meta">
+      <div class="lang-toggle" id="lang-toggle">
+        <button id="lang-fa" class="active" type="button">FA</button>
+        <button id="lang-en" type="button">EN</button>
+      </div>
+      <span class="chip"><span class="dot" id="wsdot"></span><span id="wsstate" data-i18n="chip.connecting">در حال اتصال…</span></span>
+      <span class="chip"><span data-i18n="chip.state">وضعیت</span>: <b id="patchstate">—</b></span>
+    </div>
+  </header>
+
+  <section class="status-grid">
+    <div class="card">
+      <span class="label" data-i18n="card.version">نسخه ورک‌بادی</span>
+      <span class="value" id="s-version">—</span>
+      <span class="value small" id="s-method">—</span>
+    </div>
+
+    <div class="card">
+      <span class="label" data-i18n="card.path">مسیر نصب</span>
+      <span class="value small" id="s-path">—</span>
+    </div>
+
+    <div class="card">
+      <span class="label" data-i18n="card.guard">وضعیت نگهبان</span>
+      <span class="value" id="s-guard">—</span>
+      <span class="value small" id="s-guard-meta">—</span>
+    </div>
+
+    <div class="card">
+      <span class="label" data-i18n="card.patches">پچ‌های موفق</span>
+      <span class="value" id="s-count">۰ / ۷</span>
+      <div class="segments" id="segments">
+        <span class="seg"></span><span class="seg"></span><span class="seg"></span>
+        <span class="seg"></span><span class="seg"></span><span class="seg"></span>
+        <span class="seg"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="actions">
+    <button id="btn-install" class="primary" type="button">
+      <span data-i18n="btn.install">۱. نصب و پچ کامل</span>
+      <span class="en" data-i18n="btn.install.en">INSTALL &amp; PATCH</span>
+    </button>
+
+    <button id="btn-revert" type="button">
+      <span data-i18n="btn.revert">۲. بازگردانی</span>
+      <span class="en" data-i18n="btn.revert.en">REVERT TO PRISTINE</span>
+    </button>
+
+    <button id="btn-guard" type="button">
+      <span data-i18n="btn.guard">نصب نگهبان پس‌زمینه</span>
+      <span class="en" data-i18n="btn.guard.en">INSTALL BACKGROUND GUARD</span>
+    </button>
+
+    <button id="btn-clear" class="ghost" type="button" data-i18n="btn.clear">پاک‌سازی</button>
+  </section>
+
+  <section class="console">
+    <div class="console-bar">
+      <div class="left">
+        <span class="traffic"><i></i><i></i><i></i></span>
+        <span data-i18n="console.title">wbo-mosi://v3/engine</span>
+      </div>
+      <div><span id="counter">۰</span> <span data-i18n="console.lines">خط</span></div>
+    </div>
+    <div id="terminal">
+      <div class="empty" data-i18n="console.waiting">در انتظار جریان لاگ از هستهٔ موتور…</div>
+    </div>
+  </section>
+
+</div>
+
+<div id="overlay">
+  <div class="success-box">
+    <div class="mark">✓</div>
+    <h2 data-i18n="success.title">نصب و پچ با موفقیت کامل شد</h2>
+    <div class="count" id="success-count">۷ / ۷ لایه</div>
+    <div class="path" id="success-path">—</div>
+    <button id="btn-close-overlay" type="button" data-i18n="success.close">بستن</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

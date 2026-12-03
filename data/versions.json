@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-03T18:43:57.380Z",
+  "entries": {
+    "17b6991d47a850cbad4e4463a6b67e7484e2b7db8b2fb49f24f2be78605bf51c": {
+      "version": "37.10.3-24",
+      "state": "pristine",
+      "installDir": "C:\\Program Files\\WorkBuddyAI",
+      "firstSeen": "2026-12-03T18:43:57.380Z",
+      "lastSeen": "2026-12-03T18:43:57.380Z",
+      "seenCount": 1
+    },
+    "cbb993b797f525e30b9aacf8e1f3c41bb28cbe441430c352a608891a3e47a1b7": {
+      "version": "37.10.3-24",
+      "state": "patched",
+      "installDir": "C:\\Program Files\\WorkBuddyAI",
+      "firstSeen": "2026-12-03T18:43:57.383Z",
+      "lastSeen": "2026-12-03T18:43:57.383Z",
+      "seenCount": 1
+    }
+  },
+  "updatedAt": "2026-12-03T18:43:57.383Z"
+}
